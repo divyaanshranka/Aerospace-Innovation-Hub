@@ -4,6 +4,8 @@ B1 is an open builder community focused on helping people start, develop, docume
 
 The long-term vision is to create a collaborative environment where students, engineers, makers, researchers, and hobbyists can share ideas, receive feedback, stay accountable, and transform unfinished concepts into completed projects.
 
+Server Link: https://discord.gg/a8GxsvGs7
+
 # Mission
 
 To help ambitious builders consistently make progress on meaningful projects through collaboration, accountability, documentation, and community support.
